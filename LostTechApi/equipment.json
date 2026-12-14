@@ -1,0 +1,72 @@
+[
+  {
+    "Id": 2,
+    "Title": "HTC Vive Focus 3 Pro",
+    "Category": "VR",
+    "SerialNumber": "VR-101",
+    "PricePerDay": 1400,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 4,
+    "Title": "Canon EOS R50",
+    "Category": "\u041A\u0430\u043C\u0435\u0440\u044B",
+    "SerialNumber": "CAM-401",
+    "PricePerDay": 1050,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 5,
+    "Title": "ASUS ROG Strix G16",
+    "Category": "\u041D\u043E\u0443\u0442\u0431\u0443\u043A\u0438",
+    "SerialNumber": "NB-501",
+    "PricePerDay": 1450,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 6,
+    "Title": "BenQ MH733",
+    "Category": "\u041F\u0440\u043E\u0435\u043A\u0442\u043E\u0440\u044B",
+    "SerialNumber": "PR-601",
+    "PricePerDay": 750,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 7,
+    "Title": "Steam Deck OLED",
+    "Category": "\u041A\u043E\u043D\u0441\u043E\u043B\u0438",
+    "SerialNumber": "SD-701",
+    "PricePerDay": 850,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 8,
+    "Title": "Insta360 X4",
+    "Category": "\u041A\u0430\u043C\u0435\u0440\u044B",
+    "SerialNumber": "CAM-801",
+    "PricePerDay": 800,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 10,
+    "Title": "Nintendo Switch",
+    "Category": "\u041A\u043E\u043D\u0441\u043E\u043B\u0438",
+    "SerialNumber": "NS-2",
+    "PricePerDay": 600,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  }
+]
